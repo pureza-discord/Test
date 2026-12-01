@@ -1,0 +1,10 @@
+# Materiais locais de estudo, backups e arquivos legados (não necessários no deploy)
+*.pdf
+backup_original/
+RESUMO*.html
+cola.html
+app.js
+style.css
+data/
+.DS_Store
+Thumbs.db
